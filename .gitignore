@@ -1,0 +1,35 @@
+# Python stuff
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+uploads/
+
+# Environment variables (CRITICAL for AI/API keys)
+.env
+.flaskenv
+
+# AI/Data science specific
+data/
+outputs/
+*.log
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VS Code settings
+.vscode/
+
+Archive.zip
+Dummy_invoice.pdf
+pdf.py
+
+utils.js
+lib/
+pytest.ini
+Dockerfile
+docker-compose.yml
